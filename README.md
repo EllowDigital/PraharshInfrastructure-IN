@@ -1,64 +1,69 @@
-# Praharsh Infrastructure Website
+<div align="center">
 
-A public-facing website for Praharsh Infrastructure, presenting the company's infrastructure and supply-service portfolio, business information, and contact pathways.
+# Praharsh Infrastructure
 
-## Project overview
+**Infrastructure & supply services website**
 
-The site is built as a responsive frontend intended to communicate the company’s services clearly across desktop and mobile browsers. Business claims, project credentials, service areas, and contact information should be checked by the company before each release.
+A responsive corporate frontend presenting infrastructure services, the company's portfolio and contact pathways.
 
-## Technology stack
+![React](https://img.shields.io/badge/React-2563EB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-475569?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D9488?style=flat-square)
+![Netlify](https://img.shields.io/badge/Netlify-64748B?style=flat-square)
 
-- React and TypeScript
-- Vite
-- Tailwind CSS and reusable UI components
-- ESLint and TypeScript checks
-- Netlify-compatible deployment configuration
+[Overview](#overview) · [Quick start](#quick-start) · [Configuration](#configuration) · [Deployment](#deployment)
 
-See `package.json` for the exact dependency and script list.
+</div>
 
-## Local development
+---
 
-Requirements: Node.js and npm.
+## Overview
+
+- Company, infrastructure and supply-service information
+- Responsive portfolio and contact experience
+- Search metadata and deployment configuration
+
+## Quick start
+
+**Requirements:** Node.js · npm.
 
 ```bash
 git clone https://github.com/EllowDigital/PraharshInfrastructure-IN.git
 cd PraharshInfrastructure-IN
+git switch dev
 npm ci
 npm run dev
 ```
 
-## Build and checks
+Open the local development URL printed in the terminal.
 
-```bash
-npm run check
-npm run build
-npm run preview
-```
+## Developer commands
 
-The `check` script runs the configured type, lint, and build steps. Verify all commands against `package.json` if the project scripts change.
+| Command           | Purpose                       |
+| :---------------- | :---------------------------- |
+| `npm run check`   | Run configured project checks |
+| `npm run build`   | Build for production          |
+| `npm run preview` | Preview build                 |
 
-## Environment configuration
+See [package.json](package.json) for all scripts and dependencies. Work on `dev` and open a pull request into `main`.
 
-A sample environment file is available at `.env.example`. Use only values required for your own local environment, and keep local overrides out of source control.
+## Configuration
 
-- Never put SMTP passwords, mail-provider API keys, private database URLs, or other server-side secrets into variables exposed to the browser.
-- If mail or contact forms use a backend function, keep credentials server-side and validate requests.
-- Use synthetic data while developing.
+Review `.env.example` for local configuration. Keep SMTP passwords, mail-provider keys and private database URLs server-side. Validate contact form requests on the backend; use synthetic data and keep customer information out of issues and logs.
 
-## Deployment checklist
+## Deployment
 
-Before release, verify:
+Verify approved business claims, project credentials, service areas and contact information, mobile layout, keyboard navigation, forms, canonical domain, metadata and hosting environment.
 
-- Business details, telephone/email links, and project information
-- Canonical domain, page titles, descriptions, and social metadata
-- Mobile layout, keyboard navigation, forms, and external links
-- Hosting environment variables and build output directory
-- No test configuration or private credentials are included in the client bundle
+## Contributing & license
 
-## Security and privacy
+Keep changes focused and include validation results. Follow [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md); report vulnerabilities privately rather than exposing credentials or personal data.
 
-Do not publish customer information, internal documents, or production logs. Report suspected vulnerabilities privately to the maintainer rather than adding exploit details to public issues.
+See [LICENSE](LICENSE). Project-specific code, branding, copy and assets are not granted for open-source reuse unless expressly authorized by the rights holder. Third-party dependencies retain their own licenses.
 
-## License
+---
 
-See [LICENSE](LICENSE). This repository does not grant open-source reuse of its code, branding, content, or assets unless the applicable rights holder explicitly authorizes it. Third-party dependencies retain their own licenses.
+<div align="center">
+<sub>Developed by <a href="https://github.com/EllowDigital">EllowDigital</a> · <a href="https://github.com/EllowDigital/PraharshInfrastructure-IN/issues">Project issues</a></sub>
+</div>
