@@ -40,11 +40,11 @@ Open the local development URL printed in the terminal.
 
 ## Developer commands
 
-| Command | Purpose |
-| :--- | :--- |
-| `npm run check` | Run configured project checks |
-| `npm run build` | Build for production |
-| `npm run preview` | Preview build |
+| Command           | Purpose                       |
+| :---------------- | :---------------------------- |
+| `npm run check`   | Run configured project checks |
+| `npm run build`   | Build for production          |
+| `npm run preview` | Preview build                 |
 
 See [package.json](package.json) for all scripts and dependencies. Work on `dev` and open a pull request into `main`.
 
